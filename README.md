@@ -10,10 +10,11 @@ this is our main file-https://github.com/9720430/Portfolio-dragon-dungeon/tree/m
  
 Still in progress:
 - [Display limitations.]
-# [Gaven's Calculator]
-![Calculator](https://github.com/gavenLeef/programmingPortfolio/blob/main/images/Calc.png?raw=true)
+  
+# [Portfolio-dragon-dungeon ]
+![Calculator](<img width="1021" height="758" alt="Screenshot 2026-12-17 at 7 50 43 AM" src="https://github.com/user-attachments/assets/4242d3c2-49fc-49b2-958f-dd750f53a401" />)
 ## Overview
-[I have built a graphical calculator equipped with a digital display and an interactive button layout. Users can perform standard addition, subtraction, multiplication, and division along with additional functions like square roots, sine calculations, and sign toggles. this calculator allows users to operate the it either by clicking on screen buttons with a mouse or by typing directly on the keyboard.]
+[it is a dungeon crawler closer to Pokemon than Zelda. Targeted towards teens, or anybody who is interested in JRPG's. and our goal was to create a game that will let you explore the world we create and fight monsters that spawn in encounter screens. One feature that was implemented is WASD movement which lets you move around the over world, and mouse use to select an action during the battle sub-screen.  There is a title screen, a save feature, a shopkeeper, and the more you walk around the world the more monsters you encounter, once you kill enough monsters you can unlock the forest to fight stronger monsters which from there you can buy flippers from the merchant to beat the even stronger monsters.And there is an equipment and health/xp system as well as run features.]
 
 ## Current Status
 Working:
